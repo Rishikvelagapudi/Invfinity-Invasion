@@ -1,0 +1,8 @@
+{
+  "name": "Response Innovator",
+  "description": "A prestigious forensic analysis platform themed with the State Emblem of India, featuring navy and royal aesthetics for advanced investigations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
